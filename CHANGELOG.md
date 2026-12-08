@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 172
-- analytics: maintenance and dependency updates (2026-12-08 13:11)
+## Sprint 173
+- analytics: maintenance and dependency updates (2026-12-08 17:09)
